@@ -1423,6 +1423,10 @@ Política y corrupción: un laberinto con salida <br>
 <small> *La Razón*, La Paz, 18 de abril de 1998. </small> <br>
 <small> [PDF](/files/columnas-pre-2012/1998-04-18_politica-y-corrupcion-un-laberinto-con-salida.pdf) </small>
 
+Entrevista: respuestas a preguntas vacías sobre Aurora <br>
+<small> *Los Tiempos*, Cochabamba, 5 de abril de 1998. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/1998-04-05_entrevista-respuestas-a-preguntas-vacias-sobre-aurora.pdf) </small>
+
 Elecciones municipales: candidaturas o figuras <br>
 <small> Suplemento *Tiempo Político*, *La Razón*, La Paz, 2 de noviembre de 1997. </small> <br>
 <small> [PDF](/files/columnas-pre-2012/1997-11-02_elecciones-municipales-candidaturas-o-figuras.pdf) </small>
