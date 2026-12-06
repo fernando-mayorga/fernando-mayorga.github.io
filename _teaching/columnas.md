@@ -1142,6 +1142,94 @@ Dos en uno <br>
 <details class="sub-group" markdown="1">
 <summary>2000–2004</summary>
 
+Aventurario <br>
+<small> *La Razón*, La Paz, 31 de diciembre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-12-31_aventurario.pdf) </small>
+
+Octubre y después <br>
+<small> *La Razón*, La Paz, 15 de diciembre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-12-15_octubre-y-despues.pdf) </small>
+
+El rumbo de la política <br>
+<small> *La Razón*, La Paz, 8 de diciembre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-12-08_el-rumbo-de-la-politica.pdf) </small>
+
+Diciembre, local y nacional <br>
+<small> *La Razón*, La Paz, 15 de noviembre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-11-15_diciembre-local-y-nacional.pdf) </small>
+
+Cosas del fútbol <br>
+<small> *La Razón*, La Paz, 2 de noviembre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-11-02_cosas-del-futbol.pdf) </small>
+
+De Clausewitz a Habermas <br>
+<small> *La Razón*, La Paz, 23 de octubre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-10-23_de-clausewitz-a-habermas.pdf) </small>
+
+La confesión de Julio Iglesias <br>
+<small> *La Razón*, La Paz, 10 de octubre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-10-10_la-confesion-de-julio-iglesias.pdf) </small>
+
+De un día al otro <br>
+<small> *La Razón*, La Paz, 26 de septiembre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-09-26_de-un-dia-al-otro.pdf) </small>
+
+Lunes y jueves <br>
+<small> *La Razón*, La Paz, 12 de septiembre de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-09-12_lunes-y-jueves.pdf) </small>
+
+Sobredosis <br>
+<small> *La Razón*, La Paz, 27 de agosto de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-08-27_sobredosis.pdf) </small>
+
+Reencuentros y cuentos <br>
+<small> Suplemento *Tiempo Político*, *La Razón*, La Paz, 21 de agosto de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-08-21_reencuentros-y-cuentos.pdf) </small>
+
+Apagones <br>
+<small> *La Razón*, La Paz, 15 de agosto de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-08-15_apagones.pdf) </small>
+
+La oposición y sus avatares <br>
+<small> *La Razón*, La Paz, 31 de julio de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-07-31_la-oposicion-y-sus-avatares.pdf) </small>
+
+Ay, Compay <br>
+<small> *La Razón*, La Paz, 16 de julio de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-07-16_ay-compay.pdf) </small>
+
+Reencuentro <br>
+<small> *La Razón*, La Paz, 3 de julio de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-07-03_reencuentro.pdf) </small>
+
+Las paredes del Tenampa <br>
+<small> *La Razón*, La Paz, 20 de junio de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-06-20_las-paredes-del-tenampa.pdf) </small>
+
+Tú conspiras, yo tampoco <br>
+<small> *La Razón*, La Paz, 9 de mayo de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-05-09_tu-conspiras-yo-tampoco.pdf) </small>
+
+Un primer paso <br>
+<small> Suplemento *Tiempo Político*, *La Razón*, La Paz, 27 de marzo de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-03-27_un-primer-paso.pdf) </small>
+
+Debajo del alquitrán <br>
+<small> *La Razón*, La Paz, 27 de febrero de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-02-27_debajo-del-alquitran.pdf) </small>
+
+La democracia en cuestión <br>
+<small> *La Razón*, La Paz, 15 de febrero de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-02-15_la-democracia-en-cuestion.pdf) </small>
+
+Mascaritas y espejitos <br>
+<small> *La Razón*, número especial Alasitas, La Paz, 21 de enero de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-01-21_mascaritas-y-espejitos.pdf) </small>
+
+¿Piedras y balas? <br>
+<small> *La Razón*, La Paz, 21 de enero de 2003. </small> <br>
+<small> [PDF](/files/columnas-pre-2012/2003-01-21_piedras-y-balas.pdf) </small>
+
 El Palacio y la Calle <br>
 <small> *La Razón*, La Paz, 22 de diciembre de 2002. </small> <br>
 <small> [PDF](/files/columnas-pre-2012/2002-12-22_el-palacio-y-la-calle.pdf) </small>
