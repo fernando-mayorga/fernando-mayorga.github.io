@@ -60,7 +60,7 @@ Con Fernando Calderón y Esteban Torres <br>
 [Panel: Dilemas actuales de los gobiernos progresistas](https://www.youtube.com/watch?v=C9fLotP07PI) <br> 
 <small> *Congreso de la Asociación Latinoamericana de Sociología (ALAS) 2017*, 4 de diciembre de 2017. </small> <br>
 
-Estado Plurinacional y democracia intercultural: [parte 1](https://youtu.be/KH7lMdBBQn4?is=05QsriGE8r5TtYvK) y [parte 2](https://youtu.be/OCoZz6hVxpw?is=AFxLcv_-7D-6c6Rt)
+Estado Plurinacional y democracia intercultural: [parte 1](https://youtu.be/KH7lMdBBQn4?is=05QsriGE8r5TtYvK) y [parte 2](https://youtu.be/OCoZz6hVxpw?is=AFxLcv_-7D-6c6Rt) <br>
 <small> *40° Encontro Anoal da ANPOCS*, 26 de octubre de 2016. </small> <br> 
 
 [Comportamiento ciudadano en el referendum del 21 de febrero de 2016](https://youtu.be/Ay9bQZN0YNA?is=OwsGIKaOUBS1QV54)
